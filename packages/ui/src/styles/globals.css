@@ -1,0 +1,84 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #050816;
+  color: #f8fafc;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+.vesper-page {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 2rem;
+  background: radial-gradient(circle at top left, #172554, #020617 55%);
+}
+
+.vesper-shell {
+  width: min(1180px, 100%);
+  display: grid;
+  gap: 1.5rem;
+}
+
+.vesper-hero {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.vesper-hero h1 {
+  margin: 0;
+  font-size: clamp(2.5rem, 8vw, 5rem);
+  line-height: 0.95;
+  letter-spacing: -0.06em;
+}
+
+.vesper-hero p {
+  margin: 0;
+  max-width: 680px;
+  color: #cbd5e1;
+  font-size: 1.1rem;
+}
+
+.vesper-stage {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid rgba(148, 163, 184, 0.2);
+  border-radius: 1.5rem;
+  background: #020617;
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.45);
+}
+
+.vesper-stage__canvas {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+}
+
+.vesper-stage__canvas canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.vesper-stage__status {
+  position: absolute;
+  right: 1rem;
+  bottom: 1rem;
+  margin: 0;
+  padding: 0.5rem 0.75rem;
+  border-radius: 999px;
+  background: rgba(15, 23, 42, 0.72);
+  color: #e2e8f0;
+  font-size: 0.875rem;
+  backdrop-filter: blur(12px);
+}

@@ -1,0 +1,15 @@
+{
+  "files": [],
+  "references": [
+    { "path": "packages/shared" },
+    { "path": "packages/assets" },
+    { "path": "packages/renderer" },
+    { "path": "packages/scripting" },
+    { "path": "packages/core" },
+    { "path": "packages/plugins" },
+    { "path": "packages/cli" }
+  ],
+  "compilerOptions": {
+    "composite": true
+  }
+}
