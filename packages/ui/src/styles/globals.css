@@ -82,3 +82,140 @@ body {
   font-size: 0.875rem;
   backdrop-filter: blur(12px);
 }
+
+.vesper-demo {
+  display: grid;
+  gap: 1rem;
+}
+
+.vesper-demo__header {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: flex-start;
+}
+
+.vesper-demo h2 {
+  margin: 0;
+  font-size: clamp(1.5rem, 4vw, 2.5rem);
+  letter-spacing: -0.04em;
+}
+
+.vesper-demo p {
+  margin: 0.35rem 0 0;
+  color: #cbd5e1;
+}
+
+.vesper-demo__status {
+  flex: 0 0 auto;
+  border: 1px solid rgba(148, 163, 184, 0.24);
+  border-radius: 999px;
+  padding: 0.5rem 0.75rem;
+  background: rgba(15, 23, 42, 0.72);
+  color: #bfdbfe;
+  font-size: 0.875rem;
+}
+
+.vesper-demo__stage {
+  position: relative;
+  min-height: 360px;
+  overflow: hidden;
+  border: 1px solid rgba(148, 163, 184, 0.24);
+  border-radius: 1.5rem;
+  background: #020617;
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.35);
+}
+
+.vesper-runtime {
+  position: absolute;
+  inset: 0;
+  display: grid;
+}
+
+.vesper-runtime__background,
+.vesper-runtime__characters,
+.vesper-runtime__dialogue {
+  position: absolute;
+  inset: 0;
+}
+
+.vesper-runtime__background {
+  background: #020617;
+}
+
+.vesper-runtime__characters {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 2rem;
+  padding-bottom: 8rem;
+  pointer-events: none;
+}
+
+.vesper-runtime__character {
+  width: min(220px, 28vw);
+  min-height: 320px;
+  display: grid;
+  place-items: center;
+  border-radius: 999px 999px 1.5rem 1.5rem;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  color: white;
+  font-size: clamp(1.25rem, 3vw, 2rem);
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.35);
+}
+
+.vesper-runtime__dialogue {
+  inset: auto 1.25rem 1.25rem;
+  display: grid;
+  gap: 0.5rem;
+  min-height: 9rem;
+  padding: 1rem;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 1.25rem;
+  background: rgba(2, 6, 23, 0.78);
+  backdrop-filter: blur(16px);
+}
+
+.vesper-runtime__speaker {
+  color: #93c5fd;
+  font-weight: 800;
+}
+
+.vesper-runtime__text {
+  color: #f8fafc;
+  line-height: 1.6;
+}
+
+.vesper-runtime__choices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 0.5rem;
+}
+
+.vesper-runtime__choices button {
+  border: 1px solid rgba(147, 197, 253, 0.45);
+  border-radius: 999px;
+  padding: 0.6rem 0.9rem;
+  background: rgba(30, 64, 175, 0.72);
+  color: white;
+  cursor: pointer;
+  font: inherit;
+}
+
+.vesper-runtime__choices button:hover,
+.vesper-runtime__choices button:focus-visible {
+  background: rgba(37, 99, 235, 0.9);
+  outline: none;
+}
+
+.vesper-demo__error {
+  border: 1px solid rgba(248, 113, 113, 0.35);
+  border-radius: 1rem;
+  padding: 1rem;
+  background: rgba(127, 29, 29, 0.35);
+  color: #fecaca;
+}

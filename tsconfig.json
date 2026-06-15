@@ -4,10 +4,13 @@
     { "path": "packages/shared" },
     { "path": "packages/assets" },
     { "path": "packages/renderer" },
+    { "path": "packages/runtime-dom" },
     { "path": "packages/scripting" },
+    { "path": "packages/demo" },
     { "path": "packages/core" },
     { "path": "packages/plugins" },
-    { "path": "packages/cli" }
+    { "path": "packages/cli" },
+    { "path": "packages/ui" }
   ],
   "compilerOptions": {
     "composite": true

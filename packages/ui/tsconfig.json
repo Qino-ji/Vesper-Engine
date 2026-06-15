@@ -34,7 +34,11 @@
   ],
   "references": [
     { "path": "../shared" },
+    { "path": "../assets" },
     { "path": "../renderer" },
-    { "path": "../scripting" }
+    { "path": "../runtime-dom" },
+    { "path": "../scripting" },
+    { "path": "../demo" },
+    { "path": "../core" }
   ]
 }

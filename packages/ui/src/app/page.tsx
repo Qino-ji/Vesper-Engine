@@ -1,3 +1,4 @@
+import { VesperDemo } from "@/components/VesperDemo";
 import { VesperStage } from "@/components/VesperStage";
 
 export default function Page() {
@@ -9,6 +10,7 @@ export default function Page() {
           <p>A modern Ren'Py-style visual novel engine built for speed, safety, CSS-driven UI, and plugin-first extension.</p>
         </div>
         <VesperStage />
+        <VesperDemo />
       </section>
     </main>
   );

@@ -4,7 +4,11 @@
   "private": true,
   "type": "module",
   "dependencies": {
+    "@vesper/assets": "workspace:*",
+    "@vesper/core": "workspace:*",
+    "@vesper/demo": "workspace:*",
     "@vesper/renderer": "workspace:*",
+    "@vesper/runtime-dom": "workspace:*",
     "@vesper/scripting": "workspace:*",
     "@vesper/shared": "workspace:*",
     "next": "^15.0.0",

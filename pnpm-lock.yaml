@@ -48,6 +48,18 @@ importers:
         specifier: workspace:*
         version: link:../shared
 
+  packages/demo:
+    dependencies:
+      '@vesper/assets':
+        specifier: workspace:*
+        version: link:../assets
+      '@vesper/scripting':
+        specifier: workspace:*
+        version: link:../scripting
+      '@vesper/shared':
+        specifier: workspace:*
+        version: link:../shared
+
   packages/plugins:
     dependencies:
       '@vesper/shared':
@@ -63,6 +75,21 @@ importers:
         specifier: ^8.0.0
         version: 8.19.0
 
+  packages/runtime-dom:
+    dependencies:
+      '@vesper/assets':
+        specifier: workspace:*
+        version: link:../assets
+      '@vesper/renderer':
+        specifier: workspace:*
+        version: link:../renderer
+      '@vesper/scripting':
+        specifier: workspace:*
+        version: link:../scripting
+      '@vesper/shared':
+        specifier: workspace:*
+        version: link:../shared
+
   packages/scripting:
     dependencies:
       '@vesper/shared':
@@ -73,9 +100,21 @@ importers:
 
   packages/ui:
     dependencies:
+      '@vesper/assets':
+        specifier: workspace:*
+        version: link:../assets
+      '@vesper/core':
+        specifier: workspace:*
+        version: link:../core
+      '@vesper/demo':
+        specifier: workspace:*
+        version: link:../demo
       '@vesper/renderer':
         specifier: workspace:*
         version: link:../renderer
+      '@vesper/runtime-dom':
+        specifier: workspace:*
+        version: link:../runtime-dom
       '@vesper/scripting':
         specifier: workspace:*
         version: link:../scripting

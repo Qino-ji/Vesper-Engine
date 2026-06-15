@@ -10,6 +10,7 @@
   ],
   "scripts": {
     "dev": "pnpm -r --parallel dev",
+    "demo": "pnpm --filter @vesper/ui dev",
     "build": "pnpm -r build",
     "typecheck": "pnpm -r typecheck",
     "test": "pnpm -r test",

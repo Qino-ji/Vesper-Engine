@@ -8,6 +8,8 @@
       "@vesper/assets": ["./packages/assets/src"],
       "@vesper/renderer": ["./packages/renderer/src"],
       "@vesper/scripting": ["./packages/scripting/src"],
+      "@vesper/runtime-dom": ["./packages/runtime-dom/src"],
+      "@vesper/demo": ["./packages/demo/src"],
       "@vesper/core": ["./packages/core/src"],
       "@vesper/plugins": ["./packages/plugins/src"],
       "@vesper/cli": ["./packages/cli/src"],
