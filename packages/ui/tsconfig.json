@@ -12,10 +12,10 @@
     ],
     "paths": {
       "@/*": [
-        "packages/ui/src/*"
+        "./src/*"
       ],
       "@vesper/*": [
-        "packages/*/src"
+        "../../packages/*/src"
       ]
     },
     "lib": [
