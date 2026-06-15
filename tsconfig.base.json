@@ -3,6 +3,17 @@
     "target": "ES2022",
     "module": "ESNext",
     "moduleResolution": "Bundler",
+    "baseUrl": ".",
+    "paths": {
+      "@vesper/shared": ["packages/shared/src"],
+      "@vesper/assets": ["packages/assets/src"],
+      "@vesper/renderer": ["packages/renderer/src"],
+      "@vesper/scripting": ["packages/scripting/src"],
+      "@vesper/core": ["packages/core/src"],
+      "@vesper/plugins": ["packages/plugins/src"],
+      "@vesper/cli": ["packages/cli/src"],
+      "@/*": ["packages/ui/src/*"]
+    },
     "strict": true,
     "declaration": true,
     "declarationMap": true,
@@ -12,6 +23,7 @@
     "isolatedModules": true,
     "resolveJsonModule": true,
     "skipLibCheck": true,
+    "composite": true,
     "types": ["node"]
   }
 }
